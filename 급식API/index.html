@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자운고등학교 급식 정보</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" type="text/css" href="https://npmcdn.com/flatpickr/dist/themes/airbnb.css">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <header class="hero">
+            <h1>자운고등학교 급식</h1>
+            <h3 id="todayText" class="today-text">오늘은 0월 0일 0요일입니다</h3>
+            <p class="subtitle" style="font-size: 1.05rem; margin-bottom: 2rem;">달력의 날짜를 누르면 해당 날짜의 급식을 확인할 수 있습니다.</p>
+            
+            <div class="calendar-wrapper">
+                <input type="text" id="datePicker" style="display:none;">
+            </div>
+        </header>
+
+        <main id="mealContainer" class="meal-grid">
+            <div class="loader-container" id="loader">
+                <div class="spinner"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- 달력 라이브러리 (Flatpickr) 및 한국어 언어팩 -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://npmcdn.com/flatpickr/dist/l10n/ko.js"></script>
+    <script src="script.js?v=2"></script>
+</body>
+</html>
